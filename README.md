@@ -1,6 +1,6 @@
 # try-clojure
 
-A mostly empty clojure project used in the [installing clojure](www.clojure.org) video.
+A mostly empty Clojure project used in the [installing clojure](https://clojure.org) video.
 
 ## Tests
 
